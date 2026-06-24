@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787043219337",
+    "project_id": "potsecsrcplatform",
+    "storage_bucket": "potsecsrcplatform.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787043219337:android:fe4e540837eaa5d1805358",
+        "android_client_info": {
+          "package_name": "com.example.potsecsrcplatform"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO16FjBvHei9ndZgcivE_XHapFeSV_5OM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
